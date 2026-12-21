@@ -117,7 +117,7 @@ label { font-weight: 600; font-size: 0.9rem; }
 .swipe-card.dragging { transition: none; cursor: grabbing; }
 .poster { width: 100%; height: 100%; object-fit: cover; display: block; }
 .poster-fallback { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 1.5rem; }
-.poster-fallback span { font-size: 1.8rem; font-weight: 800; text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5); }
+.poster-fallback span { font-size: 1.8rem; font-weight: 800; text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5); overflow-wrap: anywhere; hyphens: auto; }
 .poster-fallback small { opacity: 0.8; margin-top: 0.3rem; }
 .stamp { position: absolute; top: 1.4rem; padding: 0.3rem 0.8rem; border: 4px solid; border-radius: 10px; font-weight: 900; font-size: 1.8rem; letter-spacing: 0.08em; pointer-events: none; }
 .stamp.like { left: 1.2rem; color: var(--green); border-color: var(--green); transform: rotate(-14deg); }
